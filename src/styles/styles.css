@@ -87,6 +87,7 @@ body {
 }
 
 .bookmarks ul li.folder a {
+  font-weight: var(--bookmark-folder-font-weight);
   color: var(--bookmark-folder-color);
   cursor: pointer;
 }

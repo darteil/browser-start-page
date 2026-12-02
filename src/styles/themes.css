@@ -1,26 +1,27 @@
 .container[data-theme='default'] {
-  --background-color: #f8f8f8;
+  --background-color: #dad7cd;
 
   --folder-color: #353535;
-  --folder-background-color: #ebedef;
+  --folder-background-color: #c3b6a1;
   --folder-border-color: #353535;
 
-  --folder-active-color: #353535;
-  --folder-active-background-color: #c3c7cc;
+  --folder-active-color: #dad7cd;
+  --folder-active-background-color: #264027;
   --folder-active-border-color: #353535;
 
-  --folder-hover-color: #386ac3;
-  --folder-hover-border-color: #386ac3;
-  --folder-hover-active-color: #353535;
+  --folder-hover-color: #264027;
+  --folder-hover-border-color: #264027;
+  --folder-hover-active-color: #dad7cd;
   --folder-hover-active-border-color: #353535;
   --folder-hover-background-color: #c3c7cc;
 
   --bookmark-color: #353535;
-  --bookmark-folder-color: #e88501;
+  --bookmark-folder-color: #264027;
+  --bookmark-folder-font-weight: bold;
 
-  --bookmark-hover-color: #f8f8f8;
-  --bookmark-hover-folder-color: #f8f8f8;
-  --bookmark-hover-background-color: #386ac3;
+  --bookmark-hover-color: #dad7cd;
+  --bookmark-hover-folder-color: #dad7cd;
+  --bookmark-hover-background-color: #264027;
 
   --settings-color: #353535;
   --settings-border-color: #353535;
@@ -28,13 +29,13 @@
 
   --buttons-color: #353535;
   --buttons-border-color: #353535;
-  --buttons-active-color: #353535;
-  --buttons-active-background-color: #c3c7cc;
-  --buttons-background-color: #ebedef;
-  --buttons-hover-color: #386ac3;
-  --buttons-hover-background-color: #ebedef;
-  --buttons-hover-active-color: #353535;
-  --buttons-hover-active-background-color: #c3c7cc;
+  --buttons-active-color: #dad7cd;
+  --buttons-active-background-color: #264027;
+  --buttons-background-color: #c3b6a1;
+  --buttons-hover-color: #264027;
+  --buttons-hover-background-color: #c3b6a1;
+  --buttons-hover-active-color: #dad7cd;
+  --buttons-hover-active-background-color: #264027;
 
   --search-color: #353535;
   --search-border-color: #353535;
@@ -60,6 +61,7 @@
 
   --bookmark-color: #65584b;
   --bookmark-folder-color: #714e24;
+  --bookmark-folder-font-weight: bold;
 
   --bookmark-hover-color: #e9dcc0;
   --bookmark-hover-folder-color: #e9dcc0;
